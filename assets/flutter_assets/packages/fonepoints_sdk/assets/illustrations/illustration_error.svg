@@ -1,0 +1,22 @@
+<svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path opacity=".35" d="M40 73.333c18.41 0 33.333-14.923 33.333-33.333C73.333 21.59 58.41 6.667 40 6.667 21.59 6.667 6.667 21.59 6.667 40 6.667 58.41 21.59 73.333 40 73.333z" fill="url(#s2anhydnta)"/>
+    <path d="M49.373 54.05 25.95 30.627a3.283 3.283 0 0 1 0-4.64l.037-.037a3.283 3.283 0 0 1 4.64 0L54.05 49.373a3.283 3.283 0 0 1 0 4.64l-.037.037a3.283 3.283 0 0 1-4.64 0z" fill="url(#34ec7bx1tb)"/>
+    <path d="M25.95 49.373 49.373 25.95a3.283 3.283 0 0 1 4.64 0l.037.037a3.283 3.283 0 0 1 0 4.64L30.627 54.05a3.283 3.283 0 0 1-4.64 0l-.037-.037a3.283 3.283 0 0 1 0-4.64z" fill="url(#t4rg89uiwc)"/>
+    <defs>
+        <linearGradient id="s2anhydnta" x1="40" y1="6.667" x2="40" y2="73.333" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#FCA29B"/>
+            <stop offset=".422" stop-color="#F04438"/>
+            <stop offset="1" stop-color="#D92D20"/>
+        </linearGradient>
+        <linearGradient id="34ec7bx1tb" x1="40" y1="24.99" x2="40" y2="55.01" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#FCA29B"/>
+            <stop offset=".422" stop-color="#F04438"/>
+            <stop offset="1" stop-color="#D92D20"/>
+        </linearGradient>
+        <linearGradient id="t4rg89uiwc" x1="40" y1="24.99" x2="40" y2="55.01" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#FCA29B"/>
+            <stop offset=".422" stop-color="#F04438"/>
+            <stop offset="1" stop-color="#D92D20"/>
+        </linearGradient>
+    </defs>
+</svg>

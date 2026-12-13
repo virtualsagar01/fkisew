@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="@dimen/_18sdp" android:width="@dimen/_18sdp" android:viewportWidth="18.0" android:viewportHeight="18.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:translateX="9.0" android:translateY="9.0">
+        <path android:fillColor="?colorControlNormal" android:pathData="@string/uikit_checkbox3_path_unchecked" />
+    </group>
+</vector>

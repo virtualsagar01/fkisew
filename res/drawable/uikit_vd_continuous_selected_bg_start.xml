@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<clip android:gravity="end" android:clipOrientation="horizontal"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <shape android:shape="rectangle">
+        <solid android:color="@color/uikit_ec_color_primary_bg_light" />
+    </shape>
+</clip>

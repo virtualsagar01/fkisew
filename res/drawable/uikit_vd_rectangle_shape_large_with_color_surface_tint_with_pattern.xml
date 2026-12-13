@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list android:color="?colorControlHighlight"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="@dimen/uikit_shape_corner_size_large" />
+            <solid android:color="@color/uikit_ec_color_card_bg" />
+        </shape>
+    </item>
+    <item android:gravity="end" android:drawable="@drawable/uikit_ic_line_success" />
+    <item android:gravity="end|center|top" android:drawable="@drawable/uikit_20dp_ic_check" android:top="@dimen/_6sdp" android:right="@dimen/_6sdp" />
+</layer-list>

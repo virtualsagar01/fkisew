@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@android:color/transparent" />
+            <corners android:radius="@dimen/uikit_shape_corner_size_large" />
+            <stroke android:width="@dimen/_1sdp" android:color="@color/uikit_ec_color_secondary_muted" />
+        </shape>
+    </item>
+</selector>

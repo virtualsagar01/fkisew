@@ -1,0 +1,24 @@
+<!--
+  ~ Copyright (C) 2026 The Android Open Source Project
+  ~
+  ~ Licensed under the Apache License, Version 2.0 (the "License");
+  ~ you may not use this file except in compliance with the License.
+  ~ You may obtain a copy of the License at
+  ~
+  ~      http://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~ Unless required by applicable law or agreed to in writing, software
+  ~ distributed under the License is distributed on an "AS IS" BASIS,
+  ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~ See the License for the specific language governing permissions and
+  ~ limitations under the License.
+  -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="12dp"
+    android:height="15dp"
+    android:viewportWidth="12"
+    android:viewportHeight="15">
+  <path
+      android:pathData="M10.667,6C10.667,4.762 10.175,3.575 9.3,2.7C8.425,1.825 7.238,1.333 6,1.333C4.762,1.333 3.575,1.825 2.7,2.7C1.825,3.575 1.333,4.762 1.333,6C1.333,7.44 2.145,8.991 3.199,10.376C4.217,11.715 5.386,12.797 6,13.33C6.614,12.797 7.783,11.715 8.801,10.376C9.855,8.991 10.667,7.44 10.667,6ZM7.333,6C7.333,5.264 6.736,4.667 6,4.667C5.264,4.667 4.667,5.264 4.667,6C4.667,6.736 5.264,7.333 6,7.333C6.736,7.333 7.333,6.736 7.333,6ZM8.667,6C8.667,7.473 7.473,8.667 6,8.667C4.527,8.667 3.333,7.473 3.333,6C3.333,4.527 4.527,3.333 6,3.333C7.473,3.333 8.667,4.527 8.667,6ZM12,6C12,7.889 10.965,9.735 9.863,11.184C8.745,12.652 7.473,13.821 6.837,14.37C6.825,14.38 6.813,14.39 6.801,14.399C6.57,14.573 6.289,14.667 6,14.667C5.711,14.667 5.43,14.573 5.199,14.399C5.187,14.39 5.175,14.38 5.163,14.37C4.527,13.821 3.255,12.652 2.137,11.184C1.035,9.735 0,7.889 0,6C0,4.409 0.632,2.882 1.757,1.757C2.882,0.632 4.409,0 6,0C7.591,0 9.118,0.632 10.243,1.757C11.368,2.882 12,4.409 12,6Z"
+      android:fillColor="#6D7579"/>
+</vector>

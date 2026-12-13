@@ -1,0 +1,23 @@
+<svg width="163" height="90" viewBox="0 0 163 90" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="topLeftRadius">
+      <path d="
+        M16 0
+        H163
+        V90
+        H0
+        V16
+        Q0 0 16 0
+        Z
+      "/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#topLeftRadius)">
+    <path
+      opacity="0.05"
+      d="M162.829 0.047001C162.829 0.047001 135.044 -1.99068 124.742 20.7677C114.439 43.5262 107.92 54.539 88.2952 54.1467C68.6707 53.754 59.5519 51.9257 50.3019 75.9952C41.0521 100.065 7.56807 87.0269 8.13337e-06 69.222L0 0.047001H162.829Z"
+      fill="black"
+    />
+  </g>
+</svg>

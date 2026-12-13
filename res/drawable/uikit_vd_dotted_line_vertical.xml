@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:left="-600.0dip" android:right="-600.0dip">
+        <rotate android:fromDegrees="90.0">
+            <shape android:shape="line">
+                <stroke android:width="@dimen/uikit_divider_thickness" android:color="@color/uikit_ec_color_border" android:dashWidth="@dimen/uikit_divider_dash_width" android:dashGap="@dimen/uikit_divider_dash_gap" />
+            </shape>
+        </rotate>
+    </item>
+</layer-list>

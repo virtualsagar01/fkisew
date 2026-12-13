@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true">
+        <shape android:shape="oval">
+            <corners android:radius="@dimen/_8sdp" />
+            <solid android:color="@color/uikit_ec_color_button_muted" />
+        </shape>
+    </item>
+    <item android:state_selected="true">
+        <shape android:shape="oval">
+            <corners android:radius="@dimen/_8sdp" />
+            <stroke android:width="@dimen/_1sdp" android:color="@color/uikit_ec_color_unknown_border" />
+            <solid android:color="@color/uikit_ec_color_surface_bg" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="oval">
+            <corners android:radius="@dimen/_8sdp" />
+            <solid android:color="@color/uikit_ec_color_surface_bg" />
+        </shape>
+    </item>
+</selector>

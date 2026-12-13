@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list android:color="?colorControlHighlight"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="@dimen/uikit_shape_corner_size_large" />
+            <solid android:color="@color/uikit_color_transparent" />
+        </shape>
+    </item>
+    <item android:gravity="end|bottom|center" android:drawable="@drawable/uikit_ic_hi_package_background" />
+</layer-list>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:tint="@color/uikit_ec_color_card_bg" android:height="122.0dip" android:width="13.0dip" android:viewportWidth="13.0" android:viewportHeight="122.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="#ffffffff" android:pathData="M12.01,0H8C3.58,0 0,3.58 0,8V53.25C3.45,54.14 6,57.27 6,61C6,64.73 3.45,67.86 0,68.75V114C0,118.42 3.58,122 8,122H12.01V0Z" android:fillType="evenOdd" />
+</vector>

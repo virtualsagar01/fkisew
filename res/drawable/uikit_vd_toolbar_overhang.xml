@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/uikit_ec_color_appbar_bg_top" />
+    <size android:height="@dimen/uikit_toolbar_overhang_height" android:width="@dimen/_300sdp" />
+    <corners android:bottomLeftRadius="@dimen/_50sdp" android:bottomRightRadius="@dimen/_50sdp" />
+</shape>

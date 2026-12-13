@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners android:topLeftRadius="@dimen/uikit_shape_corner_size_medium" android:topRightRadius="@dimen/uikit_shape_corner_size_medium" />
+    <solid android:color="@color/uikit_ec_color_card_bg" />
+</shape>

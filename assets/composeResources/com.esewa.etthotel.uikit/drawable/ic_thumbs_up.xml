@@ -1,0 +1,28 @@
+<!--
+  ~ Copyright (C) 2026 The Android Open Source Project
+  ~
+  ~ Licensed under the Apache License, Version 2.0 (the "License");
+  ~ you may not use this file except in compliance with the License.
+  ~ You may obtain a copy of the License at
+  ~
+  ~      http://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~ Unless required by applicable law or agreed to in writing, software
+  ~ distributed under the License is distributed on an "AS IS" BASIS,
+  ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~ See the License for the specific language governing permissions and
+  ~ limitations under the License.
+  -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="20dp"
+    android:height="20dp"
+    android:viewportWidth="20"
+    android:viewportHeight="20">
+  <group>
+    <clip-path
+        android:pathData="M0,0h20v20h-20z"/>
+    <path
+        android:pathData="M10.01,0.833C10.529,0.84 11.039,0.963 11.503,1.194C11.967,1.426 12.373,1.759 12.69,2.169C13.007,2.58 13.227,3.056 13.335,3.563C13.441,4.07 13.432,4.593 13.309,5.096L13.309,5.097L12.726,7.5H16.525C16.913,7.5 17.296,7.59 17.643,7.763C17.99,7.937 18.292,8.189 18.525,8.5C18.758,8.81 18.915,9.171 18.984,9.552C19.045,9.886 19.037,10.229 18.961,10.559L18.925,10.7L16.983,17.366C16.831,17.886 16.516,18.342 16.083,18.667C15.65,18.991 15.124,19.166 14.583,19.166H3.333C2.67,19.166 2.034,18.903 1.565,18.434C1.097,17.965 0.833,17.329 0.833,16.666V10C0.833,9.337 1.097,8.701 1.565,8.232C2.034,7.763 2.67,7.5 3.333,7.5H5.633L5.748,7.492C5.863,7.476 5.973,7.436 6.071,7.374C6.203,7.293 6.309,7.176 6.378,7.037L6.38,7.035L9.254,1.294C9.397,1.008 9.691,0.829 10.01,0.833ZM7.87,7.781L7.869,7.78C7.662,8.196 7.344,8.547 6.95,8.791C6.858,8.848 6.763,8.897 6.666,8.941V17.5H14.583C14.763,17.5 14.939,17.441 15.083,17.333C15.227,17.225 15.333,17.073 15.383,16.9L17.325,10.233L17.347,10.139C17.363,10.044 17.362,9.946 17.344,9.851C17.321,9.724 17.269,9.604 17.191,9.5C17.114,9.397 17.013,9.312 16.897,9.254C16.782,9.196 16.654,9.166 16.525,9.166H11.666C11.411,9.166 11.169,9.049 11.011,8.848C10.853,8.647 10.796,8.385 10.857,8.136L11.69,4.704L11.691,4.7C11.755,4.441 11.759,4.169 11.704,3.908C11.649,3.646 11.535,3.4 11.372,3.189C11.208,2.977 10.998,2.805 10.759,2.686C10.668,2.641 10.573,2.605 10.476,2.576L7.87,7.781ZM2.5,16.666C2.5,16.887 2.588,17.099 2.744,17.256C2.9,17.412 3.112,17.5 3.333,17.5H5V9.166H3.333C3.112,9.166 2.9,9.254 2.744,9.411C2.588,9.567 2.5,9.779 2.5,10V16.666Z"
+        android:fillColor="#3CA2FE"/>
+  </group>
+</vector>

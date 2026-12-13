@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="14.0dip" android:width="14.0dip" android:viewportWidth="72.0" android:viewportHeight="72.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="#ff494c49" android:pathData="M63.637,68H8.858C5.792,68 3,65.299 3,62.333v-48.1C3,11.348 5.628,9 8.858,9h54.778C66.694,9 69,11.25 69,14.233v48.1C69,65.458 66.594,68 63.637,68zM8.858,12C7.478,12 6,12.897 6,14.233v48.1C6,63.654 7.442,65 8.858,65h54.778C64.918,65 66,63.778 66,62.333v-48.1C66,12.897 65.05,12 63.637,12H8.858z" />
+    <path android:fillColor="#ff494c49" android:pathData="M4,23h63v3h-63z" />
+    <path android:fillColor="#ff9cdd87" android:pathData="M17.533,30.853h6.913v6.913h-6.913z" />
+    <path android:fillColor="#ff9cdd87" android:pathData="M32.512,30.853h6.914v6.913h-6.914z" />
+    <path android:fillColor="#ff9cdd87" android:pathData="M47.49,30.853h6.914v6.913h-6.914z" />
+    <path android:fillColor="#ff9cdd87" android:pathData="M17.533,41.223h6.913v6.912h-6.913z" />
+    <path android:fillColor="#ff9cdd87" android:pathData="M32.512,41.223h6.914v6.912h-6.914z" />
+    <path android:fillColor="#ff9cdd87" android:pathData="M47.49,41.223h6.914v6.912h-6.914z" />
+    <path android:fillColor="#ff9cdd87" android:pathData="M17.533,51.593h6.913v6.912h-6.913z" />
+    <path android:fillColor="#ff9cdd87" android:pathData="M32.512,51.593h6.914v6.912h-6.914z" />
+    <path android:fillColor="#ff9cdd87" android:pathData="M47.49,51.593h6.914v6.912h-6.914z" />
+    <path android:fillColor="#ff494c49" android:pathData="M20.5,16.5c-0.828,0 -1.5,-0.672 -1.5,-1.5V6c0,-0.828 0.672,-1.5 1.5,-1.5S22,5.172 22,6v9C22,15.828 21.328,16.5 20.5,16.5z" />
+    <path android:fillColor="#ff494c49" android:pathData="M34.5,16.5c-0.828,0 -1.5,-0.672 -1.5,-1.5V6c0,-0.828 0.672,-1.5 1.5,-1.5S36,5.172 36,6v9C36,15.828 35.328,16.5 34.5,16.5z" />
+    <path android:fillColor="#ff494c49" android:pathData="M51.5,16.5c-0.828,0 -1.5,-0.672 -1.5,-1.5V6c0,-0.828 0.672,-1.5 1.5,-1.5S53,5.172 53,6v9C53,15.828 52.328,16.5 51.5,16.5z" />
+</vector>

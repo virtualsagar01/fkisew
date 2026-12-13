@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_checked="false" android:drawable="@drawable/uikit_28dp_ic_love" />
+    <item android:state_checked="true" android:drawable="@drawable/uikit_28dp_ic_love_filled" />
+    <item android:drawable="@drawable/uikit_28dp_ic_love" />
+</selector>

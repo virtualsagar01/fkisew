@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient android:startColor="#ffb26606" android:endColor="#ffe59939" android:useLevel="false" android:angle="0.0" android:type="linear" />
+        </shape>
+    </item>
+    <item>
+        <bitmap android:src="@drawable/uikit_img_hi_bg_ecard" />
+    </item>
+</layer-list>

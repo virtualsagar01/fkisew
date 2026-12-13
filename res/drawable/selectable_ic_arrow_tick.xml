@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_selected="true" android:drawable="@drawable/uikit_28dp_multi_ic_tick_filled" />
+    <item android:drawable="@drawable/uikit_28dp_ic_right_grey" />
+</selector>
